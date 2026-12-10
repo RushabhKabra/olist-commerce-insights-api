@@ -1,0 +1,13 @@
+The file late_delivery.joblib is a scikit-learn pipeline trained on the
+Olist Brazilian E-Commerce Public Dataset.
+
+Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+Mirror used for this training run:
+https://github.com/olist/work-at-olist-data
+commit d9e49802f3e92d09ee94ab9ccc5e457f207a8959
+
+The dataset is licensed CC BY-NC-SA 4.0:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The model artifact and models/metrics.json are shared under that same license.
+The Python code in this repository is MIT. See the README.
