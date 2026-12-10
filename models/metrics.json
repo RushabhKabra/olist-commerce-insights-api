@@ -1,0 +1,130 @@
+{
+  "model_name": "logistic_regression",
+  "class_weight": "balanced",
+  "solver": "lbfgs",
+  "min_frequency": 50,
+  "split": "chronological",
+  "holdout_fraction": 0.2,
+  "threshold": 0.63,
+  "threshold_rule": "Maximize F1 on the training split. Ties take the higher threshold. The holdout was not used to choose it.",
+  "train_f1_at_threshold": 0.2583,
+  "n_rows": 96470,
+  "n_train": 77176,
+  "n_test": 19294,
+  "late_train": 5860,
+  "late_test": 674,
+  "train_purchase_start": "2016-09-15 12:16:38",
+  "train_purchase_end": "2018-05-26 18:16:57",
+  "test_purchase_start": "2018-05-26 18:18:03",
+  "test_purchase_end": "2018-08-29 15:00:37",
+  "positive_rate_train": 0.0759,
+  "positive_rate_test": 0.0349,
+  "holdout": {
+    "roc_auc": 0.6989,
+    "average_precision": 0.0768,
+    "brier": 0.2633,
+    "at_threshold": {
+      "precision": 0.0608,
+      "recall": 0.4036,
+      "f1": 0.1057,
+      "accuracy": 0.7615,
+      "predicted_positive_rate": 0.2317
+    },
+    "at_0_5": {
+      "precision": 0.0574,
+      "recall": 0.7774,
+      "f1": 0.1069,
+      "accuracy": 0.5461,
+      "predicted_positive_rate": 0.4733
+    }
+  },
+  "baselines": {
+    "majority_class_accuracy": 0.9651,
+    "shorter_promise_roc_auc": 0.7503,
+    "different_state_roc_auc": 0.4017
+  },
+  "coefficients": {
+    "positive": [
+      {
+        "feature": "seller_state=MA",
+        "coefficient": 1.8672
+      },
+      {
+        "feature": "customer_state=infrequent",
+        "coefficient": 1.4144
+      },
+      {
+        "feature": "customer_state=AL",
+        "coefficient": 1.203
+      },
+      {
+        "feature": "customer_state=PA",
+        "coefficient": 0.7762
+      },
+      {
+        "feature": "customer_state=SE",
+        "coefficient": 0.6566
+      },
+      {
+        "feature": "category=audio",
+        "coefficient": 0.6347
+      },
+      {
+        "feature": "customer_state=MA",
+        "coefficient": 0.5778
+      },
+      {
+        "feature": "customer_state=CE",
+        "coefficient": 0.5641
+      }
+    ],
+    "negative": [
+      {
+        "feature": "customer_state=PR",
+        "coefficient": -1.0686
+      },
+      {
+        "feature": "customer_state=MG",
+        "coefficient": -0.9876
+      },
+      {
+        "feature": "customer_state=SP",
+        "coefficient": -0.9013
+      },
+      {
+        "feature": "customer_state=DF",
+        "coefficient": -0.8538
+      },
+      {
+        "feature": "category=food_drink",
+        "coefficient": -0.6831
+      },
+      {
+        "feature": "estimated_days",
+        "coefficient": -0.6423
+      },
+      {
+        "feature": "customer_state=RO",
+        "coefficient": -0.6323
+      },
+      {
+        "feature": "category=market_place",
+        "coefficient": -0.6243
+      }
+    ]
+  },
+  "features": [
+    "price",
+    "freight_value",
+    "item_count",
+    "estimated_days",
+    "same_state",
+    "customer_state",
+    "seller_state",
+    "category"
+  ],
+  "label": "Delivered calendar date is after the estimated calendar date.",
+  "primary_seller": "Highest item price, then lowest seller_id.",
+  "sklearn_version": "1.10.0",
+  "limitation": "class_weight='balanced' makes late_probability a ranking score, not a calibrated frequency. About 7% of delivered orders are late. Categories seen on fewer than 50 training orders share one weight, and so does any category absent from training."
+}

@@ -1,0 +1,48 @@
+{
+  "dataset": "Olist Brazilian E-Commerce Public Dataset",
+  "license": "CC BY-NC-SA 4.0",
+  "kaggle_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+  "mirror_url": "https://github.com/olist/work-at-olist-data",
+  "mirror_commit": "d9e49802f3e92d09ee94ab9ccc5e457f207a8959",
+  "orders": 400,
+  "status_counts": {
+    "canceled": 10,
+    "delivered": 385,
+    "shipped": 2,
+    "unavailable": 3
+  },
+  "files": {
+    "olist_customers_dataset.csv": {
+      "rows": 400,
+      "sha256": "993a276293bdfc1177d4a842d1302fcd9ea6f99337eec6da4a7055d245dfbcf4"
+    },
+    "olist_order_items_dataset.csv": {
+      "rows": 493,
+      "sha256": "87f9326cd6c847de2108f5d487de4f6b3b5db71db508677040b20a53b28d41d8"
+    },
+    "olist_order_payments_dataset.csv": {
+      "rows": 413,
+      "sha256": "1db4b839d4f3e93397c9755a24abcdaf7e1877b7832bd34dd9afd01c385fbdb6"
+    },
+    "olist_order_reviews_dataset.csv": {
+      "rows": 409,
+      "sha256": "f3904a50abac488e2f1217b9a8198b3b87c0d2dfe254873186cd99d1ab3697dc"
+    },
+    "olist_orders_dataset.csv": {
+      "rows": 400,
+      "sha256": "198d763b631dab75068613182fbbf9877f9adceef1eefa3771675c60ee3bfd68"
+    },
+    "olist_products_dataset.csv": {
+      "rows": 397,
+      "sha256": "9a2e28d7a0ad9838c5b9b5a8dcc4e416d3164e6c5f7a421849b49f5f0606826a"
+    },
+    "olist_sellers_dataset.csv": {
+      "rows": 242,
+      "sha256": "90a7d0e077162adefed62096b058df6cc381f4145e235d6d9931fca0e22a2865"
+    },
+    "product_category_name_translation.csv": {
+      "rows": 71,
+      "sha256": "a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278"
+    }
+  }
+}
