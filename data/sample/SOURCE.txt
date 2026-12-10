@@ -1,0 +1,27 @@
+Brazilian E-Commerce Public Dataset by Olist
+Source page: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+Files copied from: https://github.com/olist/work-at-olist-data
+Mirror commit: d9e49802f3e92d09ee94ab9ccc5e457f207a8959 (2022-03-04)
+License: CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0)
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This directory is a subset of 400 orders, not the full 99,441.
+Field values are copied verbatim. The ETL does the type cleaning.
+
+Selection, in order, from scripts/build_sample.py:
+1. Every order from a customer_unique_id with at least 4 orders in the full dataset.
+2. The 10 canceled orders with the smallest order_id
+   that are not already included.
+3. Round-robin across 2017-01 through 2018-08, taking remaining
+   delivered orders with the smallest order_id, until the sample
+   reaches 400.
+4. If needed, replace fill orders so the sample contains at least
+   5 calendar-late deliveries and 5
+   deliveries that miss the midnight timestamp but land on the
+   estimated calendar date.
+
+Related customer, item, payment, review, product, and seller rows
+are the raw rows referenced by those orders.
+product_category_name_translation.csv is the full 71-row file.
+
+Status counts in this sample: canceled=10, delivered=385, shipped=2, unavailable=3
